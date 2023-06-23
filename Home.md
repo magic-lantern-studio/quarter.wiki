@@ -15,4 +15,4 @@ Quarter is built using CMake tools. It is maintained and tested on the Windows 1
 
 For information on how to build Quarter:
 
-* TBD
+* [Quarter Build Environment for Linux](https://github.com/magic-lantern-studio/quarter/wiki/Quarter-1.1.0-Build-Instructions-for-Linux)
