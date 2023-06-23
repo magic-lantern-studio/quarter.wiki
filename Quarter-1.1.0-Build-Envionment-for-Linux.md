@@ -5,7 +5,7 @@ This page describes how to build version 1.1.0 of the Quarter GUI for Coin 3D. T
 ## Table of Contents
 * [Dependencies](#dependencies)
 * [Download the Source](#download-the-source)
-* [SoQt Build Instructions](#quarter-build-instructions)
+* [Quarter Build Instructions](#quarter-build-instructions)
   * [Run CMake](#run-cmake)
   * [Build Quarter](#build-quarter)
   * [Install Quarter](#install-quarter)
