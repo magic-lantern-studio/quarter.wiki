@@ -37,7 +37,7 @@ These instructions focus on building the Quarter GUI library using CMake. The in
 Use _cmake_ to generate a build environment with UNIX Makefiles.
 
 ````
-cmake -Hquarter -Bquarter_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/local -DCMAKE_PREFIX_PATH="/usr/local" -DSOQT_USE_QT5=TRUE -DSOQT_BUILD_DOCUMENTATION=OFF
+cmake -Hquarter -Bquarter_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/local -DCMAKE_PREFIX_PATH="/usr/local" -DQUARTER_USE_QT5=TRUE -DQUARTER_BUILD_DOCUMENTATION=OFF
 ````
 
 This will create a **quarter_build** directory containing the build Makefile hierarchy. Qt 5.x.x will be used; make sure that _qmake_ is in your **PATH** environment variable so that cmake can find the version of Qt5 that you want to use (i.e. 'export PATH=$HOME/Qt/5.15.0/gcc_64/bin:$PATH').
