@@ -44,7 +44,7 @@ This will create a **quarter_build** directory containing the build Makefile hie
 
 > :information_source: **_Note_**: To make a Debug version of the build, use **-DCMAKE_BUILD_TYPE=Debug**.
 
-> :information_source: **_Note_**: To make a version that uses QOpenGLWidget instead of QGLWidget, use the _qopenglwidget-port_ branch and define **-DQUARTER_USE_QOPENGLWidget=TRUE**.
+> :information_source: **_Note_**: To make a version that uses _QOpenGLWidget_ instead of _QGLWidget_, use the _qopenglwidget-port_ branch and define **-DQUARTER_USE_QOPENGLWIDGET=TRUE**.
 
 ## Build Quarter
 
