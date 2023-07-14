@@ -7,6 +7,8 @@ This page describes how to build version 1.1.0 of the Quarter GUI for Coin 3D. T
 * [Download the Source](#download-the-source)
 * [Quarter Build Instructions](#quarter-build-instructions)
   * [Run CMake](#run-cmake)
+    * [Qt5 Configuration](#qt5-configuration)
+    * [Qt6 Configuration](#qt6-configuration)
   * [Build Quarter](#build-quarter)
   * [Install Quarter](#install-quarter)
 
@@ -31,7 +33,7 @@ Note that the master branch contains the source from the original Coin3D Quarter
 
 # Quarter Build Instructions
 
-These instructions focus on building the Quarter GUI library using CMake. The instructions are geared towards an Ubuntu 18.04 LTS host development platform.
+These instructions focus on building the Quarter GUI library using CMake. The instructions are geared towards an Ubuntu 22.04 LTS host development platform.
 
 ## Run CMake
 
