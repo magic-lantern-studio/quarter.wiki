@@ -1,6 +1,7 @@
 This page describes how to build version 1.1.0 of the Quarter GUI for Coin 3D. These instructions use the new CMake build environment (autoconf method has been deprecated). Original instructions may be found on the [BuildWithCMake](https://github.com/coin3d/coin/wiki/BuildWithCMake) wiki page in the coin project.
 
-> ℹ️ **_Note:_** These instructions work for both the Linux and MacOS platforms.
+>[!Note]
+> These instructions work for both the Linux and MacOS platforms.
 
 ## Table of Contents
 * [Dependencies](#dependencies)
@@ -49,9 +50,11 @@ cmake -Hquarter -Bquarter_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -
 
 This will create a **quarter_build** directory containing the build Makefile hierarchy. Qt 5.x.x will be used; make sure that _qmake_ is in your **PATH** environment variable so that cmake can find the version of Qt5 that you want to use (i.e. 'export PATH=$HOME/Qt/5.15.0/gcc_64/bin:$PATH').
 
-> :information_source: **_Note_**: To make a Debug version of the build, use **-DCMAKE_BUILD_TYPE=Debug**.
+>[!Note]
+> To make a Debug version of the build, use **-DCMAKE_BUILD_TYPE=Debug**.
 
-> :information_source: **_Note_**: To make a version that uses _QOpenGLWidget_ instead of _QGLWidget_, use the _qopenglwidget-port_ branch and define **-DQUARTER_USE_QOPENGLWIDGET=TRUE**.
+>[!Note]
+> To make a version that uses _QOpenGLWidget_ instead of _QGLWidget_, use the _qopenglwidget-port_ branch and define **-DQUARTER_USE_QOPENGLWIDGET=TRUE**.
 
 ### Qt6 Configuration
 
@@ -62,7 +65,8 @@ cmake -Hquarter -Bquarter_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Debug -DC
 ````
 This will create a **quarter_build** directory containing the build Makefile hierarchy. Qt 6.x.x will be used; make sure that _qmake_ is in your **PATH** environment variable so that cmake can find the version of Qt6 that you want to use (i.e. 'export PATH=$HOME/Qt/6.5.1/gcc_64/bin:$PATH').
 
-> :information_source: **_Note_**: Qt6 will use the _QOpenGLWidget_ by default. The _master_ branch should work fine without additional configuration.
+>[!Note]
+> Qt6 will use the _QOpenGLWidget_ by default. The _master_ branch should work fine without additional configuration.
 
 ## Build Quarter
 
