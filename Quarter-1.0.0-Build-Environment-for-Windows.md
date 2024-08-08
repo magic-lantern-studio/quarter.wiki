@@ -31,7 +31,7 @@ Note that the master branch contains the source from the original Coin3D Quarter
 
 # Quarter Build Instructions
 
-These instructions focus on building the Quarter GUI library using CMake. The instructions are geared towards an Ubuntu 22.04 LTS host development platform.
+These instructions focus on building the Quarter GUI library using CMake. The instructions are geared towards an Windows 10 host development platform.
 
 ## Run CMake
 
