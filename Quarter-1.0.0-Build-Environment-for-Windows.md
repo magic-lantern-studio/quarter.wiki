@@ -48,6 +48,10 @@ cmake -Hquarter -Bquarter_build -G "Visual Studio 15 2017" -A x64 -DCMAKE_BUILD_
 This will create a **quarter_build** directory containing the build Makefile hierarchy. Qt 5.x.x will be used; make sure that _qmake_ is in your **PATH** environment variable so that cmake can find the version of Qt5 that you want to use (i.e. 'export PATH=$HOME/Qt/5.15.0/gcc_64/bin:$PATH').
 
 >[!Note]
+> If you are using the Qt installation instructions found on [Qt5.x Build Environment on Windows](https://github.com/magic-lantern-studio/mle-documentation/wiki/Qt5.x-Build-Environment-on-Windows#qt-515-documentation),
+> then you will need to modify the CMAKE_PREFIX_PATH to "-DCMAKE_PREFIX_PATH="C:\Coin3D;C:\Qt\Qt-5.15.14\qtbase".
+
+>[!Note]
 > To make a Debug version of the build, use **-DCMAKE_BUILD_TYPE=Debug**.
 
 >[!Note]
