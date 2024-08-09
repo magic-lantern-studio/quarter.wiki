@@ -71,7 +71,7 @@ This will create a **quarter_build** directory containing the build Makefile hie
 
 ## Build Quarter
 
-Build the Quarter library, **Quarter.lib**:
+Build the Quarter library, **Quarter.dll**:
 
 ````
 cmake --build quarter_build --target ALL_BUILD --config Release -- /nologo /verbosity:minimal /maxcpucount
@@ -85,4 +85,4 @@ To install the library, header files and documentation, do the following:
 cmake --build quarter_build --target INSTALL --config Release -- /nologo /verbosity:minimal /maxcpucount
 ````
 
-The library will be installed in C:\Coin3D\lib\Quarter.lib. The header files will be installed in the C:\Coin3D\include directory. HTML pages are populated in the ??? directory. The manual pages are installed into ???.
+The library will be installed in C:\Coin3D\bin\Quarter.dll. The header files will be installed in the C:\Coin3D\include directory. HTML pages are populated in the ??? directory. The manual pages are installed into ???.
